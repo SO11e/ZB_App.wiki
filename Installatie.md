@@ -4,7 +4,7 @@
 1. Clone de Git-repo naar je computer
 2. Open de command line en navigeer naar de zojuist door je Git client aangemaakte map.
 3. Voer het volgende commando uit `npm install`
-4. Voer vervolgens het volgende commando uit `ionic state reset`
+4. Voer vervolgens het volgende commando uit `cordova prepare`
 6. Nu zou je met `ionic serve` het project moeten kunnen runnen in je browser.
 
 ## 2. Plugins installeren
