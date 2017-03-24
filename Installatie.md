@@ -16,3 +16,9 @@
 ### Bower plugin
 5. Voer het commando `bower install ngCordova --save` uit. Vergeet niet `--save` toe te voegen, anders kan iemand anders die de repo cloned niet met de app aan de slag!
 6. Kijk in `bower.json` of de plugin ook daadwerkelijk is toegevoegd.
+7. Voeg de plugin ook toe in `index.html` en in `app.js`.
+> **Voorbeeld bij ngCordova**<br />
+> `bower install ngCordova --save`<br />
+> In `bower.json` is ngCordova toegevoegd aan de dependenties.<br />
+> Aan `index.html` voeg je `<script src="lib/ngCordova/dist/ng-cordova.js"></script>` toe.<br />
+> In `app.js` voeg je `ngCordova` toe aan `app.module('zonnebloem', ['ionic', 'ngCordova', ...]`.
